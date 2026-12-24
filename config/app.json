@@ -1,6 +1,11 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "PIJAR",
+  "packageName": "com.web2apk.pijaro0tg",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "location",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
